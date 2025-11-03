@@ -18,7 +18,7 @@ A web-based tool to train **active recall** by revealing words or letters step-b
 
 ## 🚀 How to Use
 
-1. **Open the trainer** in your browser (`index.html`).  
+1. **Open the trainer** in your browser (`Memorize.html`).  
 2. Enter a **word or phrase** you want to memorize.  
 3. Click **Start** to begin the incremental training.  
 4. Type the revealed part into the input box. The trainer will:  
@@ -30,7 +30,7 @@ A web-based tool to train **active recall** by revealing words or letters step-b
 
 ## 🛠 Installation
 
-Simply clone this repository or download the ZIP, then open `index.html` in your browser:  
+Simply clone this repository or download the file directly, then open `Memorize.html` in your browser:  
 
 ```bash
 git clone https://github.com/professor-pickles-dev/memorize.git
