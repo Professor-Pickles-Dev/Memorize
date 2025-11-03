@@ -30,7 +30,7 @@ A web-based tool to train **active recall** by revealing words or letters step-b
 
 ## 🛠 Installation
 
-Simply clone this repository or download the file directly, then open `Memorize.html` in your browser:  
+Simply clone this repository or download the ZIP, extract the contents, then open `Memorize.html` in your browser:  
 
 ```bash
 git clone https://github.com/professor-pickles-dev/memorize.git
